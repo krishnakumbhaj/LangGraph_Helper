@@ -4,4 +4,12 @@ Notes/env/
 # Optional: ignore any other common virtual env folders
 # env/
 # venv/
+# Optional: ignore any other common virtual env folders
+# env/
+# venv/
+
+# Ignore virtual environments inside projects
 projects/X/env/
+
+# General pattern (uncomment if you want to ignore any `env/` directories):
+# **/env/
