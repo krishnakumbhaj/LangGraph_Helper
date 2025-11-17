@@ -1,0 +1,7 @@
+# Ignore Python virtual environments inside Notes
+Notes/env/
+
+# Optional: ignore any other common virtual env folders
+# env/
+# venv/
+projects/X/env/
